@@ -4,8 +4,7 @@ I turn messy data into decisions engineers can ship.
 
 🎓 BS Software Engineering @ COMSATS University Islamabad (5th semester, CGPA 3.60)
 🤖 ML Track Intern @ FlyRank — building CTR/engagement scoring systems
-🌍 Working toward a research-focused Master's in Germany
-🇩🇪 Learning German (targeting B1)
+
 
 ---
 
