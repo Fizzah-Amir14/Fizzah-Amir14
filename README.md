@@ -1,78 +1,60 @@
-# Hi, I'm Fizzah 👋
+# Hi, I'm Fizzah
 
-I turn messy data into decisions engineers can ship.
+Software Engineering student building **LLM-powered document automation** and ML systems
+that are evaluated honestly: I measure where a model is wrong, not just how often it's right.
 
-🎓 BS Software Engineering @ COMSATS University Islamabad (5th semester, CGPA 3.60)
-🤖 ML Track Intern @ FlyRank — building CTR/engagement scoring systems
-
-
----
-
-### 🔭 What I'm building
-## 🎓 Academics
-
-### 🧮 DSA
-
-- **[DSA](https://github.com/Fizzah-Amir14/DSA)** — Core data structures & algorithms coursework (C++)
-- **[TicTacToe](https://github.com/Fizzah-Amir14/TicTacToe)** — Console-based game implementation (Python)
-- **[Bank Transaction Manager](https://github.com/Fizzah-Amir14/Bank-Transaction-Manager)** — Financial transaction management system using a vector, supporting add/delete/update/sort and statistics calculation
-- **[Hospital Patient Registration (Max-Heap)](https://github.com/Fizzah-Amir14/Hospital-Patient-Registration-System-Using-Max-Heap-20-11-2025)** — Priority-based patient queueing system using a max-heap
-- **[Train Reservation System](https://github.com/Fizzah-Amir14/Train-Reservation-System)** — Circular deque-based seat reservation with front/back cancellation logic
-- 📦 **[+11 more DSA practice projects](https://github.com/Fizzah-Amir14?tab=repositories&q=&type=&language=c%2B%2B)** — queues, stacks, linked lists, and deque implementations covering real-world simulations (browser tabs, airport queues, food delivery, etc.)
-
-### 📘 Sem Projects
-
-- **[Vehicle Rental Management System](https://github.com/Fizzah-Amir14/Vehicle-Rental-Management-System)** — Java Swing desktop app for renting cars, buses, and trucks with type-specific pricing logic, payment processing, and an admin fleet-management panel
-- **[Smart City Navigation System](https://github.com/Fizzah-Amir14/Smart-City-Navigation-System)** — C++ console app modeling city navigation as a graph, using Dijkstra's algorithm for fastest-route calculation with real-time traffic simulation
+- BS Software Engineering @ COMSATS University Islamabad (2024–2028) · CGPA 3.60 · Honahar Scholar (full-degree scholarship)
+- Previously: Machine Learning Intern @ FlyRank (remote, Jul–Aug 2026)
+- Looking for: a **summer 2027 AI/ML engineering internship**, remote or onsite
 
 ---
 
-## 💼 Projects
+## Featured project
 
-### 🤖 Machine Learning
+### [Rechnung2X](https://github.com/Fizzah-Amir14/e-invoice): German PDF invoices → validated XRechnung e-invoices
+An LLM extracts invoice fields, a Pydantic schema checks the arithmetic and IBANs, and the
+output is EN 16931 / XRechnung 3.0 XML checked by Germany's official **KoSIT validator**.
+The evaluation asks what validators can't answer: *is the accepted invoice actually correct?*
 
-- **[FlyRank ML Internship — Search Ranking Decay Classifier](https://fizzah-amir14.github.io/flyrank-ml-internship/)** — Trained a classifier on 79M+ Google Search Console rows using DuckDB, achieving 82% accuracy / 97% recall. Includes feature leakage detection and signal audit. Deployed via Streamlit.
-- **[Learning & Practice Notebook](https://github.com/Fizzah-Amir14/Learning-and-Practice-Notebook)** — NumPy, Pandas, Matplotlib, Seaborn, statistics, and ML fundamentals practice
+| result (gpt-oss-120b) | |
+|---|---|
+| Field accuracy on held-out layouts | 97.6% |
+| Held-out invoices accepted by KoSIT | 90% |
+| Silent errors caught by a two-model agreement gate | 62 of 66 |
+| Cost | ≈ $1.50 per 1,000 invoices |
 
-### 📊 Data Analyst / Data Science
-
-- **[AI Impact on Jobs — Power BI Dashboard](https://github.com/Fizzah-Amir14/AI-Impact-on-Jobs-)** — Analyzed 5,000+ job records (2010–2025) across 10 industries; Python (pandas, matplotlib, seaborn) for EDA + interactive Power BI dashboard
-- **[Olist E-Commerce EDA](https://github.com/Fizzah-Amir14/olist-eda)** — Exploratory analysis on 100K+ Brazilian e-commerce orders answering 5 business questions using Python & Pandas
-
-
-
-**Search Ranking Decay Early-Warning Classifier**
-An early-warning system that flags when a page's search performance is about to decline — before it shows up in the traffic report.
-- Trained on ~79M rows of real Google Search Console data
-- Pipeline built with DuckDB + Hugging Face parquet tables
-- 82.1% accuracy, 97% recall on the decay class
-- Deployed as an interactive Streamlit app with live prediction gauges and feature-contribution charts
-- Documented honestly — including where it still struggles (class imbalance, label circularity)
-
-**AI Impact on Jobs — Power BI Dashboard**
-Analytics project exploring how AI adoption is reshaping job markets, built on a 5,000-row dataset with Python visualizations feeding a Power BI dashboard.
-
-**Superstore Sales Analytics**
-End-to-end sales analysis project — data cleaning, exploration, and visualization on retail transaction data.
+`Python` `Groq (gpt-oss)` `Pydantic` `FastAPI` `Docker` `KoSIT` `GitHub Actions` ·
+[Live demo](https://huggingface.co/spaces/fizzahamir-14/rechnung2x) · [Write-up](https://github.com/Fizzah-Amir14/e-invoice/blob/main/REPORT.md)
 
 ---
 
-### 🛠️ Tech I work with
+## Machine learning
 
-`Python` `SQL` `Java` `C++` `Pandas` `NumPy` `Scikit-learn` `DuckDB` `Streamlit` `Power BI` `Plotly` `Git/GitHub`
+**[FlyRank capstone: search visibility classifier](https://github.com/Fizzah-Amir14/flyrank-ml-internship)**:
+logistic regression on a 409,205-page feature set built with DuckDB from a 79M-row Google Search
+Console warehouse. 82.1% accuracy vs. a 50.1% baseline. I found a leaking feature that pushed
+ROC AUC from 0.70 to 1.0, and documented the label's limits instead of hiding them.
+[Live Streamlit app](https://flyrank-ml-internship-5tx26sdqullcgj7petr9yk.streamlit.app)
+
+## Data analysis
+
+- **[AI Impact on Jobs](https://github.com/Fizzah-Amir14/AI-Impact-on-Jobs-)**: 5,000 job records (2010–2025), Python EDA + Power BI dashboard
+- **[Olist E-Commerce EDA](https://github.com/Fizzah-Amir14/olist-eda)**: 100K+ orders; shows how late delivery drags down review scores
+
+## Computer science foundations
+
+- **[Smart City Navigation](https://github.com/Fizzah-Amir14/Smart-City-Navigation-System)**: C++, graph from scratch, Dijkstra with traffic-aware rerouting
+- **[Vehicle Rental Management](https://github.com/Fizzah-Amir14/Vehicle-Rental-Management-System)**: Java Swing, OOP design with abstract vehicle and payment types
+- **Data structures in C++**: [max-heap patient triage](https://github.com/Fizzah-Amir14/Hospital-Patient-Registration-System-Using-Max-Heap-20-11-2025) · [circular-deque train reservations](https://github.com/Fizzah-Amir14/Train-Reservation-System) · [bank transaction manager](https://github.com/Fizzah-Amir14/Bank-Transaction-Manager)
 
 ---
 
-### 📌 Why I build the way I do
+## Tech
 
-I care more about models I can explain and defend than models that just score well. If something in my work has a known weakness, you'll find it documented — not hidden. That's the standard I hold my projects to.
-
----
-
-### 📫 Let's connect
-
-[LinkedIn](#) · [Portfolio](#) · Rawalpindi, Pakistan
+**AI / ML:** LLM APIs (Groq, Gemini), structured extraction, evaluation design, scikit-learn, leakage detection
+**Data:** Python, pandas, NumPy, SQL, DuckDB, Parquet, matplotlib, Power BI
+**Engineering:** FastAPI, Pydantic, Docker, GitHub Actions, pytest, Streamlit, Gradio, Java, C++
 
 ---
 
-⭐️ Pinned below: my flagship project, the Search Ranking Decay Early-Warning Model — check it out for the full pipeline, notebooks, and write-up.
+[LinkedIn](https://www.linkedin.com/in/fizzah-82832333b/) · [Portfolio](https://fizzah-amir14.github.io/Portfolio/) · [Hugging Face](https://huggingface.co/fizzahamir-14) · fizzahamirr@gmail.com · Rawalpindi, Pakistan
